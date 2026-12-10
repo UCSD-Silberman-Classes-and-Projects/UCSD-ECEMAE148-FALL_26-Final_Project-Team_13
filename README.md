@@ -27,8 +27,8 @@ We developed an autonomous RC car that navigates a cone slalom. In the standard 
 
 **Video 1 – Yellow slalom.** Yellow cones on alternating sides, stop at pink.
 
-<p align="center"><a href="VIDEO1_LINK"><img src="docs/media/course_yellow.png" width="460" alt="Video 1: yellow slalom"></a></p>
-<p align="center"><a href="VIDEO1_LINK">▶ Watch video 1</a></p>
+<p align="center"><a href="https://drive.google.com/file/d/1WsWA_njrW1ZI4itm56Oxijach2kqBJu0/view?usp=sharing"><img src="docs/media/course_yellow.png" width="460" alt="Video 1: yellow slalom"></a></p>
+<p align="center"><a href="https://drive.google.com/file/d/1WsWA_njrW1ZI4itm56Oxijach2kqBJu0/view?usp=sharing">▶ Watch video 1</a></p>
 
 **Video 2 – Course with a gap.** One yellow cone in the middle removed (4 m gap). The car keeps alternating sides and stops at pink.
 
@@ -37,13 +37,13 @@ We developed an autonomous RC car that navigates a cone slalom. In the standard 
 
 **Video 3 – Blue circle + yellow slalom.** One full circle in front of the blue cone, then the slalom, stop at pink.
 
-<p align="center"><a href="VIDEO3_LINK"><img src="docs/media/course_video1.png" width="460" alt="Video 3: blue circle and yellow slalom"></a></p>
-<p align="center"><a href="VIDEO3_LINK">▶ Watch video 3</a></p>
+<p align="center"><a href="https://drive.google.com/file/d/19JNcISQ8BURgwbFUJEMHLwaBRskXzass/view?usp=sharing"><img src="docs/media/course_video1.png" width="460" alt="Video 3: blue circle and yellow slalom"></a></p>
+<p align="center"><a href="https://drive.google.com/file/d/19JNcISQ8BURgwbFUJEMHLwaBRskXzass/view?usp=sharing">▶ Watch video 3</a></p>
 
 **Video 4 – Color slalom + circle around blue.** Yellow → left, red → right, same color twice → straight; circle around the blue cone, stop at pink.
 
-<p align="center"><a href="VIDEO4_LINK"><img src="docs/media/course_video2.png" width="460" alt="Video 4: color slalom and circle around blue"></a></p>
-<p align="center"><a href="VIDEO4_LINK">▶ Watch video 4</a></p>
+<p align="center"><a href="https://drive.google.com/file/d/1wwi1lX77k63v7i7_q1bb0GIpTTr7Onzn/view?usp=sharing"><img src="docs/media/course_video2.png" width="460" alt="Video 4: color slalom and circle around blue"></a></p>
+<p align="center"><a href="https://drive.google.com/file/d/1wwi1lX77k63v7i7_q1bb0GIpTTr7Onzn/view?usp=sharing">▶ Watch video 4</a></p>
 
 ## Results
 
