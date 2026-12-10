@@ -21,29 +21,24 @@ We developed an autonomous RC car that navigates a cone slalom. In the standard 
 | Stop on loss of cone data or when the stop button is pressed | must have (course) | done |
 | Orange cone = pass on the right | nice to have | changed into the yellow/red color slalom (no labeled orange images) |
 | Red/blue cone walls for orientation | nice to have | dropped, cone tracking with the LiDAR replaced them |
-| Color slalom, blue-cone circles, course with a gap | added | see results |
+| Color slalom, blue-cone circles | added | see results |
 
 ## Demonstrations
 
-**Video 1 – Yellow slalom.** Yellow cones on alternating sides, stop at pink.
+**Video 1 – Yellow slalom.** Five yellow cones on alternating sides, stop at pink.
 
 <p align="center"><a href="https://drive.google.com/file/d/1WsWA_njrW1ZI4itm56Oxijach2kqBJu0/view?usp=sharing"><img src="docs/media/course_yellow.png" width="460" alt="Video 1: yellow slalom"></a></p>
 <p align="center"><a href="https://drive.google.com/file/d/1WsWA_njrW1ZI4itm56Oxijach2kqBJu0/view?usp=sharing">▶ Watch video 1</a></p>
 
-**Video 2 – Course with a gap.** One yellow cone in the middle removed (4 m gap). The car keeps alternating sides and stops at pink.
+**Video 2 – Blue circle + yellow slalom.** One full circle in front of the blue cone, then the slalom, stop at pink.
 
-<p align="center"><a href="VIDEO2_LINK"><img src="docs/media/course_gap.png" width="460" alt="Video 2: course with a gap"></a></p>
-<p align="center"><a href="VIDEO2_LINK">▶ Watch video 2</a></p>
+<p align="center"><a href="https://drive.google.com/file/d/19JNcISQ8BURgwbFUJEMHLwaBRskXzass/view?usp=sharing"><img src="docs/media/course_video1.png" width="460" alt="Video 2: blue circle and yellow slalom"></a></p>
+<p align="center"><a href="https://drive.google.com/file/d/19JNcISQ8BURgwbFUJEMHLwaBRskXzass/view?usp=sharing">▶ Watch video 2</a></p>
 
-**Video 3 – Blue circle + yellow slalom.** One full circle in front of the blue cone, then the slalom, stop at pink.
+**Video 3 – Color slalom + circle around blue.** Yellow → left, red → right, same color twice → straight; circle around the blue cone, stop at pink.
 
-<p align="center"><a href="https://drive.google.com/file/d/19JNcISQ8BURgwbFUJEMHLwaBRskXzass/view?usp=sharing"><img src="docs/media/course_video1.png" width="460" alt="Video 3: blue circle and yellow slalom"></a></p>
-<p align="center"><a href="https://drive.google.com/file/d/19JNcISQ8BURgwbFUJEMHLwaBRskXzass/view?usp=sharing">▶ Watch video 3</a></p>
-
-**Video 4 – Color slalom + circle around blue.** Yellow → left, red → right, same color twice → straight; circle around the blue cone, stop at pink.
-
-<p align="center"><a href="https://drive.google.com/file/d/1wwi1lX77k63v7i7_q1bb0GIpTTr7Onzn/view?usp=sharing"><img src="docs/media/course_video2.png" width="460" alt="Video 4: color slalom and circle around blue"></a></p>
-<p align="center"><a href="https://drive.google.com/file/d/1wwi1lX77k63v7i7_q1bb0GIpTTr7Onzn/view?usp=sharing">▶ Watch video 4</a></p>
+<p align="center"><a href="https://drive.google.com/file/d/1wwi1lX77k63v7i7_q1bb0GIpTTr7Onzn/view?usp=sharing"><img src="docs/media/course_video2.png" width="460" alt="Video 3: color slalom and circle around blue"></a></p>
+<p align="center"><a href="https://drive.google.com/file/d/1wwi1lX77k63v7i7_q1bb0GIpTTr7Onzn/view?usp=sharing">▶ Watch video 3</a></p>
 
 ## Results
 
@@ -53,7 +48,6 @@ We developed an autonomous RC car that navigates a cone slalom. In the standard 
 | Color slalom (yellow and red) + pink | 18/20 | 90 % |
 | Blue circle + yellow slalom + pink | 13/15 | 87 % |
 | Combined color slalom and blue-circle maneuver | 16/20 | 80 % |
-| Course with a 4 m gap | 3/3 | 100 % |
 
 A run counts as successful if the car completed all required maneuvers, passed every cone on the correct side without touching it, and stopped in front of the pink cone.
 
@@ -94,4 +88,3 @@ We trained our YOLO11n model on 452 self-labeled images. It reached a validation
 ## Acknowledgements
 
 Thanks to Professor Silberman and our TAs and tutors. We used AI assistants (Claude, ChatGPT) for parts of the code and this documentation; the reported results come from our driving tests, model validation and software tests.
-
